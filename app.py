@@ -45,7 +45,7 @@ def transfer_form():
     <!DOCTYPE html>
     <html>
     <head>
-        <title>CBDC Transfer Form</title>
+        <title>CBDC Transfer Form yes</title>
         <style>
             body { font-family: Arial, sans-serif; margin: 40px; }
             form { max-width: 400px; }
